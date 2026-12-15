@@ -1,0 +1,132 @@
+{
+  "business": "Ristorante entrecôte, Bergamo (nome provvisorio) - unità = 1 coperto, prezzi netti IVA",
+  "unit": "coperto",
+  "price": 36.36,
+  "variable": [
+    {
+      "label": "Entrecôte 250 g a 22 €/kg + 10% scarto [stima, da verificare al Metro]",
+      "cost": 6.11
+    },
+    {
+      "label": "Salsa al burro (30 g burro + erbe, senape, ecc.) [stima]",
+      "cost": 0.6
+    },
+    {
+      "label": "Patate al forno 300 g + olio e rosmarino [stima]",
+      "cost": 0.6
+    },
+    {
+      "label": "Pane e insalatina d'ingresso [stima]",
+      "cost": 0.5
+    },
+    {
+      "label": "Scarti e spreco cucina [stima]",
+      "cost": 0.4
+    },
+    {
+      "label": "Dolce fatto in casa (preso da 1 cliente su 2, costo 1,20 €) [stima]",
+      "cost": 0.6
+    },
+    {
+      "label": "Bevande: 30% del venduto netto in bevande (8,18 €) [stima]",
+      "cost": 2.45
+    },
+    {
+      "label": "Commissioni carta 1,5% sullo scontrino [stima]",
+      "cost": 0.6
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Affitto locale ~120-150 mq in zona centrale, 60 coperti [stima]",
+      "cost": 3000
+    },
+    {
+      "label": "Utenze: gas, luce, acqua [stima]",
+      "cost": 1800
+    },
+    {
+      "label": "Personale: cuoco, aiuto cuoco, lavapiatti, 2 camerieri (5 persone a ~2.600 €/mese di costo aziendale) [stima]",
+      "cost": 13000
+    },
+    {
+      "label": "Compenso del titolare (in sala) [stima]",
+      "cost": 2500
+    },
+    {
+      "label": "Commercialista e consulente del lavoro [stima]",
+      "cost": 400
+    },
+    {
+      "label": "Assicurazione [stima]",
+      "cost": 150
+    },
+    {
+      "label": "TARI, SIAE, tasse varie [stima]",
+      "cost": 350
+    },
+    {
+      "label": "Software cassa e prenotazioni [stima]",
+      "cost": 100
+    },
+    {
+      "label": "Marketing continuo [stima]",
+      "cost": 600
+    },
+    {
+      "label": "Manutenzioni e lavanderia tovaglie [stima]",
+      "cost": 500
+    }
+  ],
+  "startup": [
+    {
+      "label": "Cauzione affitto (3 mesi) [stima]",
+      "cost": 7500
+    },
+    {
+      "label": "Lavori e arredo: legno scuro, tavoli, sedie, luci, fioriere [stima, varia molto]",
+      "cost": 60000
+    },
+    {
+      "label": "Cucina e attrezzature (forni, piastra, frigoriferi, lavastoviglie) [stima]",
+      "cost": 35000
+    },
+    {
+      "label": "Pratiche: SCIA, HACCP, progettista, allacci [stima]",
+      "cost": 5000
+    },
+    {
+      "label": "Stoviglie, tovaglie, cassa, piccola attrezzatura [stima]",
+      "cost": 6000
+    },
+    {
+      "label": "Prima scorta di cibo e vini [stima]",
+      "cost": 8000
+    },
+    {
+      "label": "Nome, logo, insegna, sito [stima]",
+      "cost": 4000
+    },
+    {
+      "label": "Marketing di apertura [stima]",
+      "cost": 3000
+    }
+  ],
+  "days_per_month": 26,
+  "capacity_per_day": 110,
+  "plan_per_day": 55,
+  "ramp_per_day": [
+    25,
+    32,
+    38,
+    42,
+    46,
+    49,
+    51,
+    53,
+    55,
+    55,
+    55,
+    55
+  ]
+}
