@@ -69,3 +69,26 @@ Fonti: [Mapstr, Burro Restaurant Alzano](https://mapstr.com/place/jwdB0eKr2cg), 
 
 - **Ruoli: giusti.** Manca il lavapiatti (circa +1.000 € al mese) e serve esperienza vera prima di aprire.
 - **Nome "Burro": l'idea è buona, la parola da sola no.** C'è già un "Burro Restaurant" ad Alzano Lombardo, ed è un marchio debole per una catena. Tenete il burro nel concetto, ma scegliete un nome distintivo e verificatelo prima di spendere in grafica.
+
+## 3. Altri nomi valutati (21 dicembre 2026)
+
+Criteri: corto, facile da ricordare, adatto a ogni città, registrabile come marchio forte (per il franchising), legato al format.
+
+| Nome | Pro | Contro | Forza come marchio | Voto |
+| --- | --- | --- | --- | --- |
+| **Brigu** | Corto, originale, suona bene in italiano e in inglese. Viene dal cognome Briguglio, quindi ha una storia vera: "i cugini Brigu". Una ricerca online non trova locali con questo nome [da verificare nei registri] | Personale. Se un giorno un socio esce, il nome resta della società solo se è scritto nei patti. Va decisa la pronuncia (Brìgu o Brigù) e fissata nel logo | **Alta**: un nome di fantasia o di famiglia è il marchio più forte | **8/10** |
+| **Bis** | Racconta il secondo servizio di carne e patate: "fai il bis". Corto, internazionale | Parola comune, probabilmente già usata da bar e locali | Media | 7/10 |
+| **Fuso** | Unisce la salsa (burro fuso) e il dolce (cioccolato fuso). Italiano, corto | Fa pensare anche al "fuso orario". Da verificare | Media | 6,5/10 |
+| **Noce** | Da "noce di burro", morbido, elegante | Fa pensare alla frutta secca e alla gelateria | Media | 6/10 |
+| **Doppio** | Richiama il doppio servizio | Fa pensare al caffè o al bar | Media-bassa | 5,5/10 |
+| **Domus** | Latino, elegante | Usatissimo (hotel, residence, immobiliari, arredamento). Vuol dire "casa", non dice nulla di carne o burro. Era anche il nome della location per eventi | **Bassa** | 4/10 |
+| **Burro** | Racconta la salsa | C'è già Burro Restaurant ad Alzano Lombardo (BG). Parola comune | Bassa | 4/10 |
+
+**Consiglio: Brigu**, con il piatto nel sottotitolo: **"Brigu – entrecôte, burro e patate al forno"**. Molte catene usano il nome del fondatore proprio perché è unico e si difende bene. "Troppo personale" qui è un vantaggio: dà al locale una faccia e una storia da raccontare.
+
+Prima di decidere:
+
+1. verificare "Brigu" (e la seconda scelta) su TMview e UIBM nelle classi 43 e 30;
+2. controllare che siano liberi brigu.it e i profili @brigu su Instagram e TikTok;
+3. scrivere nei patti che il marchio appartiene alla società, non alle persone;
+4. depositare il marchio all'EUIPO prima di aprire.
