@@ -136,3 +136,33 @@ Regola: **città entro 1 ora da Bergamo** nei primi 3–4 locali, così il labor
 - [Affaritaliani: Le Relais de l'Entrecôte, il ristorante di un solo piatto](https://www.affaritaliani.it/cronache/Le-Relais-del-Entrecote-parigi-menu-un-solo-piatto-986669.html)
 - [Normattiva: Legge 6 maggio 2004, n. 129 (franchising)](https://www.normattiva.it/eli/id/2004/05/24/004G0161/CONSOLIDATED)
 - [Università di Torino: commento sull'affiliazione commerciale e l'unità pilota](https://iris.unito.it/retrieve/e27ce42b-a45b-2581-e053-d805fe0acbaa/QUATTROCCHIO%20L.M.%2c%20Affiliazione%20commerciale.pdf)
+
+## 9. Il piano dei soci: un anno insieme nel primo locale, poi il secondo (aggiunto il 21 dicembre 2026)
+
+Idea dei soci: lavorare insieme un anno nel locale 1, formare 3 persone e poi dedicarsi al secondo, formando nel primo chi lavorerà nel secondo.
+
+**Giudizio: è il metodo giusto.** Il primo locale fa da "scuola" per il secondo. Va corretto in quattro punti.
+
+1. **Decidono i numeri, non la data.** Il secondo locale parte quando il primo supera le soglie del punto 4 per 6 mesi di fila. Il lavoro per il secondo però si comincia prima: trovare un locale, ottenere i permessi e fare i lavori richiede 6–9 mesi.
+2. **Servono due squadre, non una.** Quando voi andate nel locale 2, qualcuno deve guidare il locale 1. Quindi bisogna formare: un **capo cucina e un responsabile di sala per il locale 1** (che vi sostituiscono) e **un capo griglia e un responsabile di sala per il locale 2**. Sono almeno 4 persone chiave, non 3.
+3. **Formare costa.** Le persone del locale 2 vanno assunte e fatte lavorare nel locale 1 per 2–3 mesi prima dell'apertura, in più rispetto all'organico normale: circa 3 persone × 2.800 € × 3 mesi = **circa 25.000 €** [stima]. Va messo nel budget del secondo locale.
+4. **Chi formate deve restare.** Il rischio è che, una volta formati, se ne vadano o aprano un locale copiato. Per evitarlo:
+   - un percorso chiaro (cameriere → responsabile → socio-gestore) e premi legati ai risultati;
+   - la salsa prodotta solo da voi o dal laboratorio centrale, mai nei locali;
+   - un patto di riservatezza.
+   Un patto di non concorrenza per un dipendente si può fare, ma deve essere pagato e limitato nel tempo e nella zona (art. 2125 c.c.) [da verificare con un consulente del lavoro].
+
+### Calendario indicativo
+
+| Mese | Cosa |
+| --- | --- |
+| 0–3 | Apertura e assestamento. Voi due sempre dentro |
+| 3–6 | Scegliere tra i dipendenti chi può crescere (vice cucina, vice sala). Manuale e schede ricetta scritti |
+| 6–9 | Controllo delle soglie. Se i numeri ci sono: ricerca del locale 2, colloqui in banca con il primo bilancio |
+| 9–12 | Firma del contratto d'affitto (con clausola di recesso) e progetto. I vice del locale 1 iniziano a gestire da soli una o due sere a settimana |
+| 12–15 | Lavori nel locale 2. Le persone del locale 2 vengono assunte e lavorano nel locale 1 |
+| 15–18 | Apertura del locale 2. Per i primi 2–3 mesi ci state voi due. Il locale 1 va avanti con i suoi responsabili e voi lo controllate ogni settimana |
+
+### Soldi per il secondo locale
+
+Dopo 12 mesi il primo locale avrà generato meno cassa che a regime: c'è il calo dei primi mesi e state ancora recuperando l'investimento. Il secondo locale sarà quindi in gran parte **finanziato dalla banca**. La banca vorrà vedere almeno un bilancio chiuso del locale 1, possibilmente in utile: tenete la contabilità in ordine dal primo giorno.
